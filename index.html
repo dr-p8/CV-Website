@@ -2,118 +2,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Al-Salem | CV</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Al-Salem | Computer Science Student</title>
+<meta name="description" content="CV of Mohammed Al-Salem, Computer Science student at Shaqra University.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B6E78'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Mohammed Al-Salem</h1>
-        <p>Computer Science Student</p>
-    </header>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" data-ar="م. السالم">M. Al-Salem</a>
+    <nav aria-label="Sections">
+      <a href="#about" data-ar="نبذة">About</a>
+      <a href="#education" data-ar="التعليم">Education</a>
+      <a href="#skills" data-ar="المهارات">Skills</a>
+      <a href="#projects" data-ar="المشاريع">Projects</a>
+      <a href="#contact" data-ar="التواصل">Contact</a>
+      <button class="lang" id="lang" type="button" aria-label="Switch language">العربية</button>
+      <button class="theme" id="theme" type="button" aria-label="Switch theme">🌙</button>
+    </nav>
+  </div>
+</header>
 
-    <main>
+<main id="top">
 
-        <section>
-            <h2>About Me</h2>
-            <p>
-                I am a Computer Science student at Shaqra University
-                with a strong interest in programming and technology.
-                I enjoy solving problems, exploring new technologies,
-                and developing my technical skills through academic
-                projects and continuous learning.
-            </p>
-        </section>
+  <section class="hero">
+    <div class="wrap">
+      <h1 data-ar="محمد السالم">Mohammed Al-Salem</h1>
+      <p class="role" data-ar="طالب علوم الحاسب في جامعة شقراء">Computer Science student at Shaqra University</p>
+      <p class="lead" data-ar="أستمتع بحل المشكلات واستكشاف التقنيات الجديدة وتطوير مهاراتي التقنية من خلال المشاريع الأكاديمية والتعلم المستمر.">I enjoy solving problems, exploring new technologies, and building my technical skills through academic projects and continuous learning.</p>
 
-        <section>
-            <h2>Education</h2>
-            <p><strong>University:</strong> Shaqra University</p>
-            <p><strong>Major:</strong> Computer Science</p>
-            <p><strong>Degree:</strong> Bachelor's Degree (In Progress)</p>
-        </section>
+      <div class="actions">
+        <a class="btn primary" href="mailto:m.a.19vb@gmail.com" data-ar="راسلني">Email me</a>
+        <a class="btn ghost" href="https://github.com/dr-p8" target="_blank" rel="noopener" data-ar="حسابي في GitHub">View my GitHub</a>
+        <a class="btn ghost" href="cv.pdf" download data-ar="تحميل السيرة الذاتية">Download CV (PDF)</a>
+      </div>
 
-        <section>
-            <h2>Technical Skills</h2>
-            <ul>
-                <li>Programming Fundamentals</li>
-                <li>Data Structures and Algorithms</li>
-                <li>HTML and CSS</li>
-                <li>SQL and Relational Databases</li>
-                <li>Database Design</li>
+      <img class="photo" src="photo.jpg" alt="Mohammed Al-Salem" onerror="this.remove()">
+    </div>
+  </section>
+
+  <section class="row" id="about">
+    <div class="wrap">
+      <h2 data-ar="نبذة عني">About me</h2>
+      <p class="about" data-ar="أنا طالب علوم حاسب في جامعة شقراء، ولدي اهتمام كبير بالبرمجة والتقنية. أستمتع بحل المشكلات واستكشاف التقنيات الجديدة وتطوير مهاراتي التقنية من خلال المشاريع الأكاديمية والتعلم المستمر.">I am a Computer Science student at Shaqra University with a strong interest in programming and technology. I enjoy solving problems, exploring new technologies, and developing my technical skills through academic projects and continuous learning.</p>
+    </div>
+  </section>
+
+  <section class="row" id="education">
+    <div class="wrap">
+      <h2 data-ar="التعليم">Education</h2>
+      <div>
+        <h3 data-ar="جامعة شقراء">Shaqra University</h3>
+        <p class="muted" data-ar="بكالوريوس علوم الحاسب">Bachelor’s degree in Computer Science</p>
+        <span class="pill" data-ar="قيد الدراسة">In progress</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="row" id="skills">
+    <div class="wrap">
+      <h2 data-ar="المهارات">Skills</h2>
+      <dl class="spec">
+        <div>
+          <dt data-ar="المهارات التقنية">Technical skills</dt>
+          <dd>
+            <ul class="chips">
+              <li data-ar="أساسيات البرمجة">Programming fundamentals</li>
+              <li data-ar="هياكل البيانات والخوارزميات">Data structures and algorithms</li>
+              <li>HTML and CSS</li>
+              <li data-ar="SQL وقواعد البيانات العلائقية">SQL and relational databases</li>
+              <li data-ar="تصميم قواعد البيانات">Database design</li>
             </ul>
-        </section>
+          </dd>
+        </div>
 
-        <section>
-            <h2>Tools and Technologies</h2>
-            <ul>
-                <li>Visual Studio Code</li>
-                <li>GitHub</li>
-                <li>MySQL</li>
-                <li>Draw.io</li>
+        <div>
+          <dt data-ar="الأدوات والتقنيات">Tools and technologies</dt>
+          <dd>
+            <ul class="chips">
+              <li>Visual Studio Code</li>
+              <li>GitHub</li>
+              <li>MySQL</li>
+              <li>Draw.io</li>
             </ul>
-        </section>
+          </dd>
+        </div>
 
-        <section>
-            <h2>Academic Projects</h2>
-            <ul>
-                <li>Personal Website Development</li>
-                <li>Relational Database Design</li>
-                <li>Algorithm Implementation</li>
+        <div>
+          <dt data-ar="المهارات الشخصية">Soft skills</dt>
+          <dd>
+            <ul class="chips">
+              <li data-ar="حل المشكلات">Problem solving</li>
+              <li data-ar="التفكير التحليلي">Analytical thinking</li>
+              <li data-ar="التفكير النقدي">Critical thinking</li>
+              <li data-ar="الاهتمام بالتفاصيل">Attention to detail</li>
+              <li data-ar="القدرة على التكيّف">Adaptability</li>
+              <li data-ar="التعلم الذاتي">Self-learning</li>
             </ul>
-        </section>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
 
-        <section>
-            <h2>Soft Skills</h2>
-            <ul>
-                <li>Problem Solving</li>
-                <li>Analytical Thinking</li>
-                <li>Critical Thinking</li>
-                <li>Attention to Detail</li>
-                <li>Adaptability</li>
-                <li>Self-Learning</li>
+  <section class="row" id="projects">
+    <div class="wrap">
+      <h2 data-ar="المشاريع الأكاديمية">Academic projects</h2>
+      <ul class="projects">
+        <li>
+          <h3 data-ar="تطوير موقع شخصي">Personal website development</h3>
+          <p data-ar="موقع السيرة الذاتية هذا، مبني بـ HTML وCSS ومنشور على GitHub Pages.">This CV site, built with HTML and CSS and published on GitHub Pages.</p>
+          <ul class="chips">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>GitHub</li>
+          </ul>
+        </li>
+
+        <li>
+          <h3 data-ar="تصميم قواعد بيانات علائقية">Relational database design</h3>
+          <p data-ar="تصميم مخططات علائقية لـ MySQL مع رسم المخططات في Draw.io.">Designing relational schemas for MySQL, with diagrams drawn in Draw.io.</p>
+          <ul class="chips">
+            <li>SQL</li>
+            <li>MySQL</li>
+            <li>Draw.io</li>
+          </ul>
+        </li>
+
+        <li>
+          <h3 data-ar="تنفيذ الخوارزميات">Algorithm implementation</h3>
+          <p data-ar="تنفيذ خوارزميات وهياكل بيانات أساسية من المقررات الدراسية.">Implementing core algorithms and data structures from coursework.</p>
+          <ul class="chips">
+            <li data-ar="الخوارزميات">Algorithms</li>
+            <li data-ar="هياكل البيانات">Data structures</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="row" id="more">
+    <div class="wrap">
+      <h2 data-ar="اللغات والاهتمامات">Languages and interests</h2>
+      <dl class="spec">
+        <div>
+          <dt data-ar="اللغات">Languages</dt>
+          <dd>
+            <ul class="chips">
+              <li data-ar="العربية (لغة أم)">Arabic (native)</li>
+              <li data-ar="الإنجليزية (متوسط)">English (intermediate)</li>
             </ul>
-        </section>
+          </dd>
+        </div>
 
-        <section>
-            <h2>Languages</h2>
-            <ul>
-                <li>Arabic - Native</li>
-                <li>English - Intermediate</li>
+        <div>
+          <dt data-ar="الاهتمامات">Interests</dt>
+          <dd>
+            <ul class="chips">
+              <li data-ar="تطوير البرمجيات">Software development</li>
+              <li data-ar="الذكاء الاصطناعي">Artificial intelligence</li>
+              <li data-ar="التقنيات الناشئة">Emerging technologies</li>
             </ul>
-        </section>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
 
-        <section>
-            <h2>Interests</h2>
-            <ul>
-                <li>Software Development</li>
-                <li>Artificial Intelligence</li>
-                <li>Emerging Technologies</li>
-            </ul>
-        </section>
+  <section class="row" id="goal">
+    <div class="wrap">
+      <h2 data-ar="الهدف الوظيفي">Career objective</h2>
+      <p class="goal" data-ar="تطوير مهاراتي التقنية والمهنية، واكتساب خبرة عملية، وتطبيق معرفتي الأكاديمية على تحديات واقعية، سعياً لمسيرة ناجحة في علوم الحاسب.">To enhance my technical and professional skills, gain practical experience, and apply my academic knowledge to real-world challenges while pursuing a successful career in computer science.</p>
+    </div>
+  </section>
 
-        <section>
-            <h2>Career Objective</h2>
-            <p>
-                To enhance my technical and professional skills,
-                gain practical experience, and apply my academic
-                knowledge to real-world challenges while pursuing
-                a successful career in computer science.
-            </p>
-        </section>
+  <section class="row" id="contact">
+    <div class="wrap">
+      <h2 data-ar="التواصل">Contact</h2>
+      <dl class="spec">
+        <div>
+          <dt data-ar="البريد">Email</dt>
+          <dd>
+            <a href="mailto:m.a.19vb@gmail.com">m.a.19vb@gmail.com</a>
+          </dd>
+        </div>
 
-        <section>
-            <h2>Contact Information</h2>
-            <p>Email: m.a.19vb@gmail.com</p>
-            <p>GitHub: <a href="https://github.com/dr-p8" target="_blank">My GitHub Profile</a></p>
-        </section>
+        <div>
+          <dt>GitHub</dt>
+          <dd>
+            <a href="https://github.com/dr-p8" target="_blank" rel="noopener">github.com/dr-p8</a>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
 
-    </main>
+</main>
 
-    <footer>
-        <p>&copy; 2026 Mohammed Al-Salem</p>
-    </footer>
+<footer>
+  <div class="wrap" data-ar="© 2026 محمد السالم">© 2026 Mohammed Al-Salem</div>
+</footer>
+
+<script>
+const R = document.documentElement;
+const B = document.getElementById('lang');
+const N = [...document.querySelectorAll('[data-ar]')];
+
+N.forEach(n => n.dataset.en = n.textContent);
+
+const T = {
+    en: 'Mohammed Al-Salem | Computer Science Student',
+    ar: 'محمد السالم | طالب علوم الحاسب'
+};
+
+function setLang(l) {
+    R.lang = l;
+    R.dir = l === 'ar' ? 'rtl' : 'ltr';
+
+    N.forEach(n => n.textContent = n.dataset[l]);
+
+    B.textContent = l === 'ar' ? 'English' : 'العربية';
+
+    document.title = T[l];
+
+    try {
+        localStorage.setItem('lang', l);
+    } catch (e) {}
+}
+
+B.addEventListener('click', () => {
+    setLang(R.lang === 'ar' ? 'en' : 'ar');
+});
+
+try {
+    if (localStorage.getItem('lang') === 'ar') {
+        setLang('ar');
+    }
+} catch (e) {}
+
+const themeBtn = document.getElementById('theme');
+
+function setTheme(mode) {
+    document.documentElement.dataset.theme = mode;
+    themeBtn.textContent = mode === 'dark' ? '☀️' : '🌙';
+
+    try {
+        localStorage.setItem('theme', mode);
+    } catch (e) {}
+}
+
+let savedTheme;
+
+try {
+    savedTheme = localStorage.getItem('theme');
+} catch (e) {}
+
+const systemTheme = window.matchMedia(
+    '(prefers-color-scheme: dark)'
+).matches ? 'dark' : 'light';
+
+setTheme(savedTheme || systemTheme);
+
+themeBtn.addEventListener('click', () => {
+    const current = document.documentElement.dataset.theme;
+    setTheme(current === 'dark' ? 'light' : 'dark');
+});
+</script>
 
 </body>
 </html>
